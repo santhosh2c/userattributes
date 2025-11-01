@@ -1,0 +1,46 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.RegionalUser",
+      "description": "RegionalUser"
+    },
+    {
+      "name": "$XSAPPNAME.Admin",
+      "description": "Admin"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "region",
+      "description": "region",
+      "valueType": "string"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "RegionalUser",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.RegionalUser"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "Admin",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.Admin"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "userattributes",
+      "description": "generated",
+      "default-role-name": "Attributes of a User",
+      "scope-references": [],
+      "attribute-references": [
+        "region"
+      ]
+    }
+  ]
+}
